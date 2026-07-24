@@ -1,0 +1,12 @@
+# Screenshots Directory
+# 
+# Capture screenshots of the application output and place them here:
+# - main_menu.png
+# - add_contact.png
+# - display_contacts.png
+# - search_contact.png
+# - export_csv.png
+# - statistics.png
+#
+# These will be referenced in the LaTeX report (report.tex).
+

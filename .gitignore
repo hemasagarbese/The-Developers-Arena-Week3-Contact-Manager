@@ -1,0 +1,53 @@
+# =============================================================================
+# Contact Management System — .gitignore
+# =============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+
+# --- Virtual Environment ---
+venv/
+env/
+.env/
+.venv/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# --- Project-Specific ---
+contacts_data.json
+contacts_export.csv
+
+# --- Coverage Reports ---
+htmlcov/
+.coverage
+.coverage.*
+*.coverage
+coverage.xml
+
+# --- Logs ---
+*.log
+
+# --- OS Files ---
+Thumbs.db
+Desktop.ini
+
+# --- Screenshots (keep directory, ignore files) ---
+screenshots/*.png
+screenshots/*.jpg
+screenshots/*.jpeg
+!screenshots/.gitkeep
+

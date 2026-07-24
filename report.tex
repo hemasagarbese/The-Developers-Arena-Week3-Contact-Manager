@@ -1,0 +1,418 @@
+% =============================================================================
+% CONTACT MANAGEMENT SYSTEM — OVERLEAF REPORT
+% =============================================================================
+% A professional 5-6 page LaTeX report for The Developers Arena
+% Python Internship — Week 3
+% =============================================================================
+
+\documentclass[12pt,a4paper]{article}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{float}
+
+% --- Page Geometry ---
+\geometry{
+    a4paper,
+    top=2.5cm,
+    bottom=2.5cm,
+    left=2.5cm,
+    right=2.5cm
+}
+
+% --- Color Definitions ---
+\definecolor{codebg}{rgb}{0.95,0.95,0.95}
+\definecolor{codeframe}{rgb}{0.6,0.6,0.6}
+\definecolor{titleblue}{rgb}{0.15,0.40,0.70}
+\definecolor{textgreen}{rgb}{0.0,0.5,0.0}
+
+% --- Code Listing Style ---
+\lstdefinestyle{pythonstyle}{
+    backgroundcolor=\color{codebg},
+    commentstyle=\color{textgreen}\itshape,
+    keywordstyle=\color{blue}\bfseries,
+    numberstyle=\tiny\color{gray},
+    stringstyle=\color{red},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,
+    breaklines=true,
+    captionpos=b,
+    keepspaces=true,
+    numbers=left,
+    numbersep=5pt,
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    tabsize=4,
+    frame=single,
+    rulecolor=\color{codeframe},
+    language=Python
+}
+
+% --- Header/Footer ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Contact Management System}
+\fancyhead[R]{\small The Developers Arena}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% --- Section Formatting ---
+\titleformat{\section}{\Large\bfseries\color{titleblue}}{}{0em}{}[\vspace{-0.5em}\rule{\textwidth}{0.4pt}]
+\titleformat{\subsection}{\large\bfseries\color{titleblue}}{}{0em}{}
+
+% --- Hyperlink Setup ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdftitle={Contact Management System Report},
+    pdfauthor={Sagar}
+}
+
+% =============================================================================
+% DOCUMENT BEGIN
+% =============================================================================
+\begin{document}
+
+% --- Cover Page ---
+\begin{titlepage}
+    \centering
+    \vspace*{3cm}
+
+    {\Huge\bfseries\color{titleblue} Contact Management System}\\[1cm]
+
+    {\Large A Professional Python Application}\\[1.5cm]
+
+    \includegraphics[width=0.3\textwidth]{screenshots/python-logo.png}\\[1.5cm]
+
+    {\large\textbf{The Developers Arena}}\\
+    {\large Python Internship — Week 3}\\[1cm]
+
+    {\large\textbf{Submitted By:}}\\
+    {\Large Sagar}\\[0.5cm]
+
+    {\large\textbf{Submitted To:}}\\
+    {\Large The Developers Arena Team}\\[1.5cm]
+
+    {\large \today}\\[2cm]
+
+    \vfill
+    {\small \textit{A project submitted in partial fulfillment of the Python Internship Program}}
+\end{titlepage}
+
+% --- Page 1: Introduction ---
+\section{Introduction}
+
+The \textbf{Contact Management System} is a console-based Python application designed to efficiently manage personal and professional contacts. This project serves as the Week 3 assignment for \textbf{The Developers Arena Python Internship Program}, focusing on core Python programming concepts such as functions, dictionaries, file handling, regular expressions, and modular programming.
+
+The application provides a user-friendly menu-driven interface that allows users to perform essential \textbf{CRUD} (Create, Read, Update, Delete) operations on contacts, with persistent storage using JSON files and CSV export capabilities.
+
+\vspace{0.5cm}
+
+\subsection{Key Highlights}
+\begin{itemize}
+    \item \textbf{100\% Python Standard Library} — No external dependencies required
+    \item \textbf{JSON Persistence} — Contacts are automatically saved and loaded
+    \item \textbf{CSV Export} — Export contacts for use in spreadsheet applications
+    \item \textbf{Input Validation} — Robust validation using regular expressions
+    \item \textbf{Error Handling} — Comprehensive try-except blocks throughout
+    \item \textbf{PEP-8 Compliant} — Clean, readable, and maintainable code
+\end{itemize}
+
+\newpage
+
+% --- Page 2: Internship Details & Project Objective ---
+\section{Internship Details}
+
+\begin{table}[H]
+    \centering
+    \begin{tabularx}{\textwidth}{l X}
+        \toprule
+        \textbf{Field} & \textbf{Details} \\
+        \midrule
+        Organization & The Developers Arena \\
+        Program & Python Internship \\
+        Week & Week 3 \\
+        Project Type & Console-Based Application \\
+        Language & Python 3.x \\
+        IDE & Visual Studio Code \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+\section{Project Objective}
+
+The primary objectives of this project are:
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \item \textbf{Implement Core CRUD Operations} — Develop functions to Add, Search, Update, and Delete contacts.
+    \item \textbf{Data Persistence} — Store contacts in a JSON file and load them automatically on startup.
+    \item \textbf{Input Validation} — Validate phone numbers, email addresses, and other fields using regular expressions.
+    \item \textbf{CSV Export} — Export the entire contact list to a CSV file for external use.
+    \item \textbf{Statistics Dashboard} — Display meaningful statistics including group-wise counts and recently updated contacts.
+    \item \textbf{Testing} — Write comprehensive unit tests using the unittest framework.
+    \item \textbf{Professional Documentation} — Prepare a README and LaTeX report suitable for GitHub and internship submission.
+\end{enumerate}
+
+\newpage
+
+% --- Page 3: Task Details & Project Description ---
+\section{Task Details}
+
+\subsection{Week 3 Assignment Requirements}
+
+The Week 3 assignment required the development of a fully functional Contact Management System with:
+
+\begin{itemize}
+    \item Menu-driven interface with 8 options (Add, Search, Update, Delete, Display, Export, Statistics, Exit)
+    \item Nested dictionary data structure for storing contacts
+    \item JSON-based data persistence
+    \item CSV export functionality
+    \item Input validation using regular expressions
+    \item Exception handling to prevent crashes
+    \item Modular functions with single responsibility
+    \item Comprehensive testing suite
+    \item Professional documentation and report
+\end{itemize}
+
+\section{Project Description}
+
+The \textbf{Contact Management System} allows users to:
+
+\begin{itemize}
+    \item \textbf{Add} new contacts with validated Name, Phone, Email, Address, and Group fields
+    \item \textbf{Search} contacts using case-insensitive partial name matching
+    \item \textbf{Update} existing contact details (Phone, Email, Address, Group)
+    \item \textbf{Delete} contacts with a confirmation prompt
+    \item \textbf{Display} all contacts in a professionally formatted table
+    \item \textbf{Export} contacts to a CSV file with proper headers
+    \item \textbf{View Statistics} including total contacts, group distribution, and recently updated contacts
+\end{itemize}
+
+\subsection{Data Structure}
+
+Contacts are stored as a nested dictionary:
+
+\begin{lstlisting}[style=pythonstyle]
+contacts = {
+    "John Doe": {
+        "phone": "9876543210",
+        "email": "john@gmail.com",
+        "address": "Hyderabad",
+        "group": "Friends",
+        "created_at": "2026-07-24 15:30:00",
+        "updated_at": "2026-07-24 15:30:00"
+    }
+}
+\end{lstlisting}
+
+\newpage
+
+% --- Page 4: Features & Implementation ---
+\section{Features}
+
+The application includes the following key features:
+
+\subsection{Input Validation}
+\begin{itemize}
+    \item \textbf{Phone}: Must contain 10--15 digits; symbols and spaces are stripped automatically
+    \item \textbf{Email}: Validated against standard email regex pattern; blank emails accepted
+    \item \textbf{Name}: Cannot be empty; minimum 2 characters
+    \item \textbf{Group}: Must be one of: Friends, Family, Work, Other
+    \item \textbf{Duplicate Prevention}: No two contacts can share the same name
+\end{itemize}
+
+\subsection{Data Persistence}
+\begin{itemize}
+    \item Contacts are automatically saved to \texttt{contacts\_data.json} after every modification
+    \item On application startup, contacts are automatically loaded from the JSON file
+    \item If the file is missing or corrupted, the application gracefully handles the error
+\end{itemize}
+
+\subsection{CSV Export}
+\begin{itemize}
+    \item Exports all contacts to \texttt{contacts\_export.csv}
+    \item Includes headers: Name, Phone, Email, Address, Group, Created Date, Updated Date
+\end{itemize}
+
+\section{Implementation}
+
+\subsection{Functions Implemented}
+
+The following functions were implemented in \texttt{contacts\_manager.py}:
+
+\begin{enumerate}
+    \item \texttt{load\_contacts()} — Load contacts from JSON file
+    \item \texttt{save\_contacts()} — Save contacts to JSON file
+    \item \texttt{validate\_phone()} — Validate and clean phone numbers
+    \item \texttt{validate\_email()} — Validate email addresses
+    \item \texttt{validate\_name()} — Validate contact names
+    \item \texttt{validate\_group()} — Validate contact group
+    \item \texttt{add\_contact()} — Add a new contact
+    \item \texttt{search\_contact()} — Search contacts by name
+    \item \texttt{update\_contact()} — Update existing contact details
+    \item \texttt{delete\_contact()} — Delete a contact
+    \item \texttt{display\_contacts()} — Display all contacts in a table
+    \item \texttt{export\_csv()} — Export contacts to CSV
+    \item \texttt{contact\_statistics()} — Display contact statistics
+    \item \texttt{main()} — Main menu loop
+\end{enumerate}
+
+\newpage
+
+% --- Page 5: Program Output ---
+\section{Program Output}
+
+\subsection{Main Menu}
+
+\begin{lstlisting}[style=pythonstyle, basicstyle=\ttfamily\small]
+========================================
+         CONTACT MANAGEMENT SYSTEM
+========================================
+
+   1. Add New Contact
+   2. Search Contact
+   3. Update Contact
+   4. Delete Contact
+   5. Display All Contacts
+   6. Export Contacts to CSV
+   7. Contact Statistics
+   8. Exit
+
+--------------------------------------------------
+Enter your choice (1-8):
+\end{lstlisting}
+
+\subsection{Adding a Contact}
+
+\begin{lstlisting}[style=pythonstyle, basicstyle=\ttfamily\small]
+==================================================
+                      ADD NEW CONTACT
+==================================================
+
+Enter Name: Sagar
+Enter Phone (10-15 digits): 9876543210
+Enter Email (optional): sagar@gmail.com
+Enter Address (optional): Vizianagaram
+
+Available Groups: Friends, Family, Work, Other
+Enter Group (default: Other): Friends
+
+[SUCCESS] Contact 'Sagar' added successfully!
+\end{lstlisting}
+
+\subsection{Display All Contacts}
+
+\begin{lstlisting}[style=pythonstyle, basicstyle=\ttfamily\small]
+==================================================
+                      ALL CONTACTS
+==================================================
+
+Name                 Phone            Email                        Address              Group        Created              Updated
+--------------------------------------------------------------------------------------------------------------------
+Alice Smith          9876543210       alice@example.com            New York             Friends      2026-07-24 10:00:00  2026-07-24 10:00:00
+Bob Johnson          9123456789       bob@example.com              Los Angeles          Work         2026-07-24 11:00:00  2026-07-24 11:00:00
+
+Total Contacts: 2
+\end{lstlisting}
+
+\subsection{Contact Statistics}
+
+\begin{lstlisting}[style=pythonstyle, basicstyle=\ttfamily\small]
+==================================================
+                  CONTACT STATISTICS
+==================================================
+
+Total Contacts      : 5
+
+Contacts by Group:
+   Friends    :   2  ██░
+   Family     :   1  █░░
+   Work       :   1  █░░
+   Other      :   1  █░░
+
+Recently Updated Contacts (Last 5):
+   1. Alice Smith              | Updated: 2026-07-24 10:00:00
+   2. Bob Johnson              | Updated: 2026-07-23 10:00:00
+\end{lstlisting}
+
+\newpage
+
+% --- Page 6: Screenshots, Testing & Conclusion ---
+\section{Screenshots}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{screenshots/main_menu.png}
+    \caption{Main Menu of the Contact Management System}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{screenshots/add_contact.png}
+    \caption{Adding a New Contact}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{screenshots/display_contacts.png}
+    \caption{Displaying All Contacts}
+\end{figure}
+
+\section{Testing}
+
+The application includes a comprehensive test suite (\texttt{test\_contacts.py}) using Python's \texttt{unittest} framework. The tests cover:
+
+\begin{itemize}
+    \item \textbf{Validation Tests} — Phone, email, name, and group validation
+    \item \textbf{CRUD Tests} — Add, search, update, and delete operations
+    \item \textbf{CSV Export Tests} — File creation, headers, and content verification
+    \item \textbf{Statistics Tests} — Group counts and recently updated ordering
+    \item \textbf{Persistence Tests} — JSON save/load cycle verification
+    \item \textbf{Edge Case Tests} — Boundary conditions and error scenarios
+\end{itemize}
+
+To run the tests:
+
+\begin{lstlisting}[style=pythonstyle, basicstyle=\ttfamily\small]
+python -m unittest test_contacts.py -v
+\end{lstlisting}
+
+\section{Conclusion}
+
+The \textbf{Contact Management System} successfully demonstrates the application of core Python programming concepts in building a real-world, functional application. The project achieves all Week 3 objectives, including:
+
+\begin{itemize}
+    \item Full CRUD functionality with professional menu interface
+    \item Robust input validation and error handling
+    \item JSON data persistence for reliable data storage
+    \item CSV export for data portability
+    \item Comprehensive test suite ensuring code reliability
+    \item Professional documentation suitable for GitHub and resume
+\end{itemize}
+
+This project has strengthened fundamental Python skills and provided hands-on experience with file handling, data structures, regular expressions, and modular programming — all essential skills for a professional Python developer.
+
+\vspace{1cm}
+
+\begin{center}
+    \large\textbf{--- End of Report ---}
+\end{center}
+
+\end{document}
+

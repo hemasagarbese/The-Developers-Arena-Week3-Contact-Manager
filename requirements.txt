@@ -1,0 +1,31 @@
+# =============================================================================
+# Contact Management System — Dependencies
+# =============================================================================
+#
+# This project uses only Python Standard Library modules.
+# No external packages are required.
+#
+# Modules used (all built-in):
+#   - json     : Data persistence (contacts_data.json)
+#   - csv      : Export contacts to CSV
+#   - re       : Regular expressions for validation
+#   - datetime : Timestamp generation
+#   - os       : File system operations
+#   - typing   : Type hints for better code clarity
+#   - unittest : Test suite (test_contacts.py)
+#
+# To run the application:
+#   python contacts_manager.py
+#
+# To run tests:
+#   python -m unittest test_contacts.py -v
+#
+# For code coverage (optional):
+#   pip install coverage
+#   coverage run -m unittest test_contacts.py
+#   coverage report -m
+#
+# =============================================================================
+# No external dependencies required.
+# =============================================================================
+
